@@ -8,7 +8,7 @@
 	"version": "0.0.1",
 	"work_dir": "./demo_scene/",
 	"data" : {
-		"name": "default-scene-name",
+	    "name": "default-scene-name",
 	    "setup:": {
 	    	"node": {
 	    		"id": 1,
