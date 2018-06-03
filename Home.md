@@ -1,1 +1,1 @@
-Welcome to the seal2d wiki!
+Welcome to the Skyla wiki!
